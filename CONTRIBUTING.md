@@ -1,23 +1,3 @@
-# Как внести вклад
+# Contributing
 
-## Добавить ресурс
-1. Форкните репозиторий.
-2. Откройте подходящий файл в `data/` и добавьте запись:
-   ```yaml
-   - {name: Название, url: "https://example.com", desc: Одно предложение о пользе и ограничениях., tags: [тег1, тег2], free: true}
-   ```
-   `free`: `true` (бесплатно), `freemium` (частично), `false` (платно).
-3. Запустите `python scripts/build.py`.
-4. Создайте Pull Request.
-
-## Критерии отбора
-- Ресурс жив и поддерживается
-- Есть чёткая польза для OSINT
-- Соответствует [ETHICS.md](ETHICS.md)
-- Описание нейтральное, без рекламы
-
-## Гайды
-Гайды лежат в `guides/`. Пишите по делу: шаги, примеры, типичные ошибки.
-
-## Стиль
-Русский язык, короткие предложения, ссылки на первоисточники.
+Submit a pull request with an entry in the relevant `resources/` document. Include the public canonical URL, purpose, responsible usage, qualitative effectiveness for a specific task, and limitations. Avoid duplicate links, unsupported accuracy claims and marketing language. Update the category count and total in README.md. Do not submit private data, illicit sources or intrusive tracking resources. See [ETHICS.md](ETHICS.md).

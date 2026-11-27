@@ -1,68 +1,45 @@
-# 🔎 OSINT Hub
+# OSINT Hub
 
-Курируемая коллекция открытых источников, инструментов и практических гайдов по OSINT (Open Source Intelligence) на русском языке.
+A curated, English-language reference for open-source intelligence (OSINT), public-interest research and evidence verification.
 
-![License](https://img.shields.io/badge/license-CC0--1.0-blue) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+![Resources](https://img.shields.io/badge/resources-66-blue) ![Categories](https://img.shields.io/badge/categories-8-blue) ![License](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
-> **Принцип:** только открытые данные, только законные цели. Читайте [ETHICS.md](ETHICS.md) перед использованием.
+## Explore the catalog
 
-## Быстрый старт
+| Research area | Resources |
+| --- | ---: |
+| [Image & Video OSINT](resources/image-video.md) | 12 |
+| [Search Engines & Web Archives](resources/search-archives.md) | 10 |
+| [Geolocation & Environmental Verification](resources/geolocation.md) | 10 |
+| [Domain, IP & Website Intelligence](resources/infrastructure.md) | 12 |
+| [Organizations, Sanctions & Public Records](resources/organizations.md) | 6 |
+| [Public Social Media & Content Verification](resources/social-media.md) | 4 |
+| [Public Blockchain Analysis](resources/blockchain.md) | 3 |
+| [Research Organization & OSINT Methodology](resources/methodology.md) | 9 |
+| **Total** | **66** |
 
-1. Прочитайте [Введение в OSINT](guides/01-getting-started.md)
-2. Настройте безопасное рабочее окружение: [OPSEC для исследователя](guides/02-opsec.md)
-3. Возьмите [шаблон расследования](checklists/investigation-template.md)
-4. Подберите ресурсы в разделах ниже
+Each entry explains what the tool does, how to use it responsibly, its practical effectiveness and its limitations. Most entries are online resources; offline utilities are explicitly identified.
 
-## Разделы ресурсов
+## Start with an evidence question
 
-<!-- RESOURCES:START -->
-| Раздел | Ресурсов |
-|---|---|
-| [Общие каталоги и агрегаторы](docs/resources/general.md) | 5 |
-| [Поисковые системы и поиск по сети](docs/resources/search-engines.md) | 7 |
-| [Домены, DNS и интернет-инфраструктура](docs/resources/domains-infrastructure.md) | 11 |
-| [Люди, никнеймы и аккаунты](docs/resources/people-usernames.md) | 6 |
-| [Изображения, видео и верификация](docs/resources/images-verification.md) | 7 |
-| [Геолокация, карты и спутники](docs/resources/geolocation-maps.md) | 7 |
-| [Транспорт: авиа и море](docs/resources/transport.md) | 4 |
-| [Компании, санкции и расследования](docs/resources/companies-sanctions.md) | 5 |
-| [Россия и СНГ](docs/resources/russia-cis.md) | 6 |
-| [Инструменты для установки и автоматизации](docs/resources/tools.md) | 7 |
-| [Обучение, практика и CTF](docs/resources/learning.md) | 6 |
-| **Всего** | **71** |
-<!-- RESOURCES:END -->
+1. Define a lawful, specific question and the scope of the research.
+2. Select the relevant category and gather only necessary public information.
+3. Record sources, timestamps and observations. Preserve original evidence.
+4. Verify significant claims with independent sources and document uncertainty.
+5. Write a reproducible report using the [investigation template](templates/investigation.md).
 
-Легенда: 🟢 бесплатно · 🟡 есть бесплатный уровень · 🔴 платно
+## Selection and limitations
 
-## Гайды
+The catalog is a selected subset of the maintainer's browser bookmarks and the previous OSINT Hub catalog. Links were selected for task relevance and normalized to public service entry points rather than private saved queries. Duplicates, personal bookmarks, general-purpose cybersecurity resources unrelated to OSINT, and intrusive or illicit data sources were excluded. Russian state-specific resources and Russia-focused categories from the previous edition are not included. Language alone is not a selection criterion.
 
-| Гайд | О чём |
-|---|---|
-| [01. Введение](guides/01-getting-started.md) | Цикл разведки, постановка задачи, источники |
-| [02. OPSEC](guides/02-opsec.md) | Изоляция, личные данные, «сокс-пуппеты» |
-| [03. Операторы поиска](guides/03-search-operators.md) | Google/Yandex-операторы с примерами |
-| [04. Никнеймы и аккаунты](guides/04-usernames.md) | Корреляция профилей без самообмана |
-| [05. Верификация изображений](guides/05-image-verification.md) | Обратный поиск, метаданные, признаки подделки |
-| [06. Геолокация](guides/06-geolocation.md) | Рабочий процесс определения места съёмки |
-| [07. Домены и инфраструктура](guides/07-domains.md) | Пассивная разведка по домену |
-| [08. Фиксация доказательств](guides/08-evidence.md) | Архивирование, хеши, цепочка хранения |
-| [09. Право и этика](guides/09-legal-ethics.md) | Границы допустимого |
+**Effectiveness guide:** High = particularly useful for the stated task when adequate data exists; Medium = useful for leads or corroboration. These are qualitative editorial assessments, not measured accuracy, test results or guarantees. Service availability, access and features may change.
 
-## Чек-листы
-- [Шаблон расследования](checklists/investigation-template.md)
-- [Шаблон отчёта](checklists/report-template.md)
+This release does not claim individual live-link testing, measured accuracy or exhaustive coverage. Verify availability, privacy policies, applicable law and terms before use. Do not upload confidential data to third-party services.
 
-## Как добавить ресурс
+## Contributing
 
-Все ресурсы хранятся в [`data/*.yml`](data/). Добавьте запись, затем:
+Suggest a public resource with its purpose, responsible usage and limitations. Read the [ethical use policy](ETHICS.md) before contributing. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-```bash
-pip install -r requirements.txt
-python scripts/build.py          # пересобрать таблицы и README
-python scripts/check_links.py    # (опционально) проверить ссылки
-```
+## License
 
-Подробности в [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Лицензия
-[CC0 1.0](LICENSE): используйте свободно.
+[CC0 1.0 Universal](LICENSE) applies to the repository's original documentation. Third-party tools and websites retain their own licenses and terms.

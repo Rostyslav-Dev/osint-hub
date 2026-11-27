@@ -1,9 +1,0 @@
-title: "Люди, никнеймы и аккаунты"
-description: "Проверка публичных следов. Работайте в рамках закона и этики (см. ETHICS.md)."
-items:
-  - {name: WhatsMyName, url: "https://whatsmyname.app", desc: "Поиск username на сотнях сайтов по открытой базе.", tags: [username], free: true}
-  - {name: Sherlock, url: "https://github.com/sherlock-project/sherlock", desc: "CLI-инструмент поиска username по соцсетям.", tags: [username, cli], free: true}
-  - {name: Maigret, url: "https://github.com/soxoj/maigret", desc: "Сбор досье по username с разбором найденных профилей.", tags: [username, cli], free: true}
-  - {name: Holehe, url: "https://github.com/megadose/holehe", desc: "Проверка, зарегистрирован ли email на популярных сервисах.", tags: [email, cli], free: true}
-  - {name: Have I Been Pwned, url: "https://haveibeenpwned.com", desc: "Проверка email в известных утечках (для защиты и аудита).", tags: [утечки, email], free: true}
-  - {name: Hunter, url: "https://hunter.io", desc: "Поиск публичных рабочих email-адресов компании и шаблонов.", tags: [email], free: freemium}

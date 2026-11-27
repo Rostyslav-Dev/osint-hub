@@ -1,8 +1,0 @@
-title: "Общие каталоги и агрегаторы"
-description: "Точки входа: каталоги инструментов и подборки, с которых удобно начинать."
-items:
-  - {name: OSINT Framework, url: "https://osintframework.com", desc: "Интерактивное дерево бесплатных инструментов по категориям.", tags: [каталог], free: true}
-  - {name: Bellingcat Online Investigation Toolkit, url: "https://bellingcat.gitbook.io/toolkit", desc: "Кураторский список инструментов от Bellingcat с описаниями и ограничениями.", tags: [каталог, журналистика], free: true}
-  - {name: IntelTechniques Tools, url: "https://inteltechniques.com/tools/", desc: "Набор поисковых форм и шпаргалок Майкла Базелла.", tags: [каталог], free: true}
-  - {name: awesome-osint, url: "https://github.com/jivoi/awesome-osint", desc: "Крупнейший awesome-список по OSINT на GitHub.", tags: [каталог, github], free: true}
-  - {name: Week in OSINT, url: "https://sector035.nl/", desc: "Еженедельная рассылка с обзором новых методов и инструментов.", tags: [рассылка], free: true}

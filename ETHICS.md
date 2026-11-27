@@ -1,19 +1,9 @@
-# Этика и допустимое использование
+# Ethical and lawful OSINT
 
-Этот репозиторий предназначен для **журналистики, исследований, верификации информации, кибербезопасности (в рамках разрешённых работ), поиска пропавших людей через легальные программы и образования**.
-
-## Принципы
-1. **Только открытые данные.** Не используем взломанные базы, украденные учётные данные, обход аутентификации.
-2. **Законность.** Соблюдайте законы своей юрисдикции и правила платформ.
-3. **Минимизация вреда.** Не публикуйте персональные данные частных лиц: адреса, телефоны, данные детей.
-4. **Пропорциональность.** Цель расследования должна оправдывать вмешательство в частную жизнь.
-5. **Проверка.** Корреляция не равна доказательству. Обозначайте степень уверенности.
-6. **Прозрачность методов.** Фиксируйте, как получены выводы.
-
-## Что не принимается в репозиторий
-- Инструменты для слежки за конкретными людьми, сталкинга и доксинга
-- Сервисы, торгующие украденными или утёкшими персональными данными
-- Инструменты для обхода защиты, взлома, фишинга и вредоносного ПО
-- Ресурсы, нарушающие законодательство о защите персональных данных
-
-Нарушающие правила записи удаляются без обсуждения.
+- Research only public information for legitimate, proportionate purposes.
+- Respect privacy, platform terms and applicable law. Public availability is not permission to target or harass people.
+- Do not use stolen credentials, illicit databases, covert tracking tools, or techniques that bypass access controls.
+- Do not publish private personal information or identify anonymous private individuals.
+- Do not probe systems without authorization. Use passive records for infrastructure research.
+- Preserve sources, document uncertainty, and avoid presenting a tool result as proof without corroboration.
+- Use local tools for sensitive evidence; never publish private query URLs, tokens or credentials.
