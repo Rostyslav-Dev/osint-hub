@@ -1,0 +1,10 @@
+title: "Поисковые системы и поиск по сети"
+description: "Обычные и специализированные поисковики. Разные системы дают разную выдачу, поэтому проверяйте минимум две."
+items:
+  - {name: Google, url: "https://www.google.com", desc: "Основной поиск; мощные операторы (site:, filetype:, intitle:, inurl:).", tags: [веб], free: true}
+  - {name: Yandex, url: "https://yandex.com", desc: "Сильный поиск по рунету и СНГ, отличный поиск по изображениям.", tags: [веб, изображения], free: true}
+  - {name: Bing, url: "https://www.bing.com", desc: "Альтернативная выдача, полезна для сравнения с Google.", tags: [веб], free: true}
+  - {name: DuckDuckGo, url: "https://duckduckgo.com", desc: "Поиск без персонализации; bang-команды для быстрых переходов.", tags: [веб], free: true}
+  - {name: Wayback Machine, url: "https://web.archive.org", desc: "Архив веб-страниц Internet Archive; история изменений сайтов.", tags: [архив], free: true}
+  - {name: archive.today, url: "https://archive.ph", desc: "Ручное архивирование страниц, удобно для фиксации доказательств.", tags: [архив], free: true}
+  - {name: Google Scholar, url: "https://scholar.google.com", desc: "Поиск научных публикаций и цитирований.", tags: [наука], free: true}

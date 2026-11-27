@@ -1,0 +1,8 @@
+title: "Компании, санкции и расследования"
+description: "Корпоративные реестры, бенефициары и санкционные списки."
+items:
+  - {name: OpenCorporates, url: "https://opencorporates.com", desc: "Крупнейшая открытая база компаний мира.", tags: [реестры], free: freemium}
+  - {name: ICIJ Offshore Leaks, url: "https://offshoreleaks.icij.org", desc: "База оффшорных структур из журналистских расследований.", tags: [оффшоры], free: true}
+  - {name: OpenSanctions, url: "https://www.opensanctions.org", desc: "Агрегатор санкционных списков и PEP.", tags: [санкции], free: freemium}
+  - {name: OCCRP Aleph, url: "https://aleph.occrp.org", desc: "Архив документов и данных для журналистских расследований.", tags: [документы], free: true}
+  - {name: OCCRP Data, url: "https://data.occrp.org", desc: "Подборка открытых данных и реестров по странам.", tags: [реестры], free: true}

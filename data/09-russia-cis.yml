@@ -1,0 +1,9 @@
+title: "Россия и СНГ"
+description: "Государственные открытые реестры и сервисы. Доступность из-за рубежа может отличаться."
+items:
+  - {name: ЕГРЮЛ/ЕГРИП (ФНС), url: "https://egrul.nalog.ru", desc: "Официальные выписки по юрлицам и ИП.", tags: [реестры], free: true}
+  - {name: Картотека арбитражных дел, url: "https://kad.arbitr.ru", desc: "Арбитражные дела и судебные акты.", tags: [суды], free: true}
+  - {name: ЕФРСБ (Федресурс), url: "https://fedresurs.ru", desc: "Сведения о банкротствах и юридически значимые сообщения.", tags: [банкротства], free: true}
+  - {name: ЕИС Закупки, url: "https://zakupki.gov.ru", desc: "Госзакупки: контракты, заказчики, поставщики.", tags: [госзакупки], free: true}
+  - {name: Rusprofile, url: "https://www.rusprofile.ru", desc: "Агрегатор данных о компаниях и связях.", tags: [компании], free: freemium}
+  - {name: Росреестр, url: "https://rosreestr.gov.ru", desc: "Сведения об объектах недвижимости (часть данных платная).", tags: [недвижимость], free: freemium}

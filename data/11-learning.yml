@@ -1,0 +1,9 @@
+title: "Обучение, практика и CTF"
+description: "Курсы, блоги и тренировочные задания."
+items:
+  - {name: Bellingcat Guides, url: "https://www.bellingcat.com/resources/", desc: "Пошаговые руководства и разборы кейсов.", tags: [гайды], free: true}
+  - {name: Trace Labs, url: "https://www.tracelabs.org", desc: "OSINT CTF по поиску пропавших людей; практика в этичной рамке.", tags: [ctf], free: true}
+  - {name: OSINT Dojo, url: "https://www.osintdojo.com", desc: "Бесплатные обучающие материалы и упражнения.", tags: [курс], free: true}
+  - {name: OSINT Curious, url: "https://osintcurio.us", desc: "Блог, подкаст и вебинары сообщества.", tags: [блог], free: true}
+  - {name: Gralhix OSINT Exercises, url: "https://gralhix.com/list-of-osint-exercises/", desc: "Список практических задач по геолокации и верификации.", tags: [практика], free: true}
+  - {name: Digital Forensic Research Lab, url: "https://dfrlab.org", desc: "Расследования и методические материалы Atlantic Council.", tags: [исследования], free: true}

@@ -1,0 +1,7 @@
+title: "Транспорт: авиа и море"
+description: "Открытые данные о перемещении судов и самолётов."
+items:
+  - {name: Flightradar24, url: "https://www.flightradar24.com", desc: "Отслеживание рейсов в реальном времени, история полётов.", tags: [авиа], free: freemium}
+  - {name: ADS-B Exchange, url: "https://www.adsbexchange.com", desc: "Нефильтрованные данные ADS-B от энтузиастов.", tags: [авиа], free: freemium}
+  - {name: MarineTraffic, url: "https://www.marinetraffic.com", desc: "Позиции судов по AIS.", tags: [море], free: freemium}
+  - {name: VesselFinder, url: "https://www.vesselfinder.com", desc: "Альтернативный сервис по судам и портам.", tags: [море], free: freemium}

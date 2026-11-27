@@ -1,0 +1,10 @@
+title: "Геолокация, карты и спутники"
+description: "Определение места съёмки, хронология по тени и спутниковые снимки."
+items:
+  - {name: Google Earth, url: "https://earth.google.com", desc: "3D-карты и исторические спутниковые снимки.", tags: [спутник], free: true}
+  - {name: Sentinel Hub EO Browser, url: "https://apps.sentinel-hub.com/eo-browser/", desc: "Свежие общедоступные снимки Sentinel и Landsat.", tags: [спутник], free: freemium}
+  - {name: OpenStreetMap, url: "https://www.openstreetmap.org", desc: "Открытая карта с богатой разметкой объектов.", tags: [карты], free: true}
+  - {name: Overpass Turbo, url: "https://overpass-turbo.eu", desc: "Запросы к данным OSM (например, найти все объекты по тегам).", tags: [osm, запросы], free: true}
+  - {name: Wikimapia, url: "https://wikimapia.org", desc: "Краудсорсинговые подписи к объектам на карте.", tags: [карты], free: true}
+  - {name: SunCalc, url: "https://www.suncalc.org", desc: "Положение солнца и тени для проверки времени и ориентации.", tags: [хронолокация], free: true}
+  - {name: PeakFinder, url: "https://www.peakfinder.com", desc: "Определение гор по панораме горизонта.", tags: [рельеф], free: freemium}

@@ -1,0 +1,10 @@
+title: "Инструменты для установки и автоматизации"
+description: "Open-source и коммерческие инструменты. Используйте только на разрешённых целях."
+items:
+  - {name: SpiderFoot, url: "https://github.com/smicallef/spiderfoot", desc: "Автоматизированный сбор данных по домену, IP, email, имени.", tags: [автоматизация], free: true}
+  - {name: theHarvester, url: "https://github.com/laramies/theHarvester", desc: "Сбор email, поддоменов и имён из открытых источников.", tags: [recon, cli], free: true}
+  - {name: Recon-ng, url: "https://github.com/lanmaster53/recon-ng", desc: "Модульный фреймворк разведки в стиле Metasploit.", tags: [recon, cli], free: true}
+  - {name: OWASP Amass, url: "https://github.com/owasp-amass/amass", desc: "Перечисление поддоменов и картирование внешней поверхности.", tags: [поддомены, cli], free: true}
+  - {name: Maltego, url: "https://www.maltego.com", desc: "Графовый анализ связей между сущностями.", tags: [граф], free: freemium}
+  - {name: Obsidian, url: "https://obsidian.md", desc: "Заметки и граф знаний; удобно вести расследование в Markdown.", tags: [заметки], free: freemium}
+  - {name: Hunchly, url: "https://www.hunch.ly", desc: "Автоматический захват страниц при расследованиях.", tags: [фиксация], free: false}

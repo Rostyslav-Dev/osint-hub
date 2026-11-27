@@ -1,0 +1,9 @@
+name: Битая ссылка
+description: Сообщить о неработающем или устаревшем ресурсе
+labels: [broken-link]
+body:
+  - type: input
+    attributes: {label: Ресурс и ссылка}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Что не так}

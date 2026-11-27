@@ -1,0 +1,24 @@
+name: Предложить ресурс
+description: Добавить новый инструмент или источник
+labels: [resource]
+body:
+  - type: input
+    attributes: {label: Название}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Ссылка}
+    validations: {required: true}
+  - type: dropdown
+    attributes:
+      label: Раздел
+      options: [Общие каталоги, Поисковики, Домены и инфраструктура, Люди и аккаунты, Изображения и верификация, Геолокация, Транспорт, Компании и санкции, Россия и СНГ, Инструменты, Обучение]
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Чем полезен и какие у него ограничения}
+    validations: {required: true}
+  - type: checkboxes
+    attributes:
+      label: Подтверждение
+      options:
+        - label: Ресурс работает с открытыми данными и не нарушает ETHICS.md
+          required: true

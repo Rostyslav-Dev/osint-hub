@@ -1,0 +1,14 @@
+title: "Домены, DNS и интернет-инфраструктура"
+description: "Разведка по доменам, сертификатам, IP-адресам и открытым сервисам. Только пассивные источники."
+items:
+  - {name: crt.sh, url: "https://crt.sh", desc: "Поиск по журналам Certificate Transparency; находит поддомены.", tags: [сертификаты, поддомены], free: true}
+  - {name: DNSDumpster, url: "https://dnsdumpster.com", desc: "Карта DNS-записей и поддоменов.", tags: [dns], free: true}
+  - {name: ViewDNS.info, url: "https://viewdns.info", desc: "Набор DNS- и WHOIS-утилит, обратные поиски.", tags: [dns, whois], free: true}
+  - {name: SecurityTrails, url: "https://securitytrails.com", desc: "История DNS, поддомены, WHOIS; есть бесплатный лимит.", tags: [dns, история], free: freemium}
+  - {name: Shodan, url: "https://www.shodan.io", desc: "Поисковик по подключённым к интернету устройствам и сервисам.", tags: [iot, сервисы], free: freemium}
+  - {name: Censys Search, url: "https://search.censys.io", desc: "Данные по хостам и сертификатам.", tags: [сервисы, сертификаты], free: freemium}
+  - {name: ZoomEye, url: "https://www.zoomeye.org", desc: "Китайский аналог Shodan.", tags: [сервисы], free: freemium}
+  - {name: urlscan.io, url: "https://urlscan.io", desc: "Безопасное сканирование URL, скриншоты, список запросов страницы.", tags: [url, анализ], free: freemium}
+  - {name: GreyNoise, url: "https://www.greynoise.io", desc: "Контекст по IP: шумовой интернет-трафик против целевых атак.", tags: [ip], free: freemium}
+  - {name: BuiltWith, url: "https://builtwith.com", desc: "Определение технологий сайта и связанных ресурсов.", tags: [технологии], free: freemium}
+  - {name: ICANN Lookup, url: "https://lookup.icann.org", desc: "Официальный RDAP/WHOIS-поиск.", tags: [whois], free: true}

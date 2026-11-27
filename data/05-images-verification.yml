@@ -1,0 +1,10 @@
+title: "Изображения, видео и верификация"
+description: "Обратный поиск, анализ метаданных и проверка подлинности контента."
+items:
+  - {name: Yandex Images, url: "https://yandex.com/images/", desc: "Один из лучших обратных поисков, особенно по лицам и местам.", tags: [обратный поиск], free: true}
+  - {name: Google Lens, url: "https://lens.google.com", desc: "Обратный поиск и распознавание объектов.", tags: [обратный поиск], free: true}
+  - {name: TinEye, url: "https://tineye.com", desc: "Обратный поиск; хорош для поиска первоисточника и дат.", tags: [обратный поиск], free: freemium}
+  - {name: InVID-WeVerify, url: "https://www.invid-project.eu/tools-and-services/invid-verification-plugin/", desc: "Браузерный плагин для верификации видео и изображений.", tags: [видео, плагин], free: true}
+  - {name: FotoForensics, url: "https://fotoforensics.com", desc: "Анализ ELA и метаданных изображений.", tags: [forensics], free: true}
+  - {name: ExifTool, url: "https://exiftool.org", desc: "Эталонный инструмент чтения и записи метаданных файлов.", tags: [метаданные, cli], free: true}
+  - {name: Verification Handbook, url: "https://verificationhandbook.com", desc: "Бесплатное руководство по верификации контента.", tags: [обучение], free: true}
