@@ -35,13 +35,13 @@ Each entry explains what the tool does, how to use it responsibly, its practical
 4. Verify significant claims with independent sources and document uncertainty.
 5. Write a reproducible report using the [investigation template](templates/investigation.md).
 
-## Selection and limitations
+## Selection Criteria and Limitations
 
-The source OSINT bookmark folder contains 2,067 entries and 1,487 distinct exact URLs. This expanded edition selects public research resources from that folder and retains the earlier curated entries. It is not an exhaustive import. Distinct services, specialized endpoints, software and reference materials are included; entries are counted as catalog resources, not necessarily distinct service providers. Links were selected for task relevance and normalized to public service entry points rather than private saved queries. Duplicates, personal bookmarks, general-purpose cybersecurity resources unrelated to OSINT, and intrusive or illicit data sources were excluded. Russian state-specific resources and Russia-focused categories from the previous edition are not included. Language alone is not a selection criterion.
+Resources are selected for their relevance to open-source intelligence, practical utility, and suitability for lawful research. The catalog includes online services, specialized tools, software, and reference materials across multiple OSINT disciplines.
 
-**Effectiveness guide:** High = particularly useful for the stated task when adequate data exists; Medium = useful for leads or corroboration. These are qualitative editorial assessments, not measured accuracy, test results or guarantees. Service availability, access and features may change.
+**Effectiveness guide:** High indicates strong practical value for a specific task; Medium indicates usefulness for discovery or corroboration; Low indicates limited reliability as standalone evidence. These ratings are qualitative assessments, not benchmark results or guarantees of accuracy.
 
-This release does not claim individual live-link testing, measured accuracy or exhaustive coverage. Verify availability, privacy policies, applicable law and terms before use. Do not upload confidential data to third-party services.
+Findings should be verified against independent sources. Tool availability, coverage, pricing, and features may change. Not all links have been individually tested. Follow applicable laws, respect privacy and platform terms, and avoid submitting sensitive information to third-party services.
 
 ## Contributing
 
